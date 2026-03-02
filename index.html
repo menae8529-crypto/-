@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هودن علي محمود | صفحتي الشخصية</title>
+
+<style>
+
+body{
+    font-family: Tahoma;
+    direction: rtl;
+    margin:0;
+    background: linear-gradient(to left,#1e3c72,#2a5298);
+    color:white;
+}
+
+/* الهيدر */
+header{
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    margin:0;
+    font-size:35px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* الكروت */
+.container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    padding-bottom:40px;
+}
+
+.card{
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* القوائم */
+ul,ol{
+    line-height:2;
+}
+
+/* الصورة */
+.programming-img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* الجدول */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+/* الفورم */
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    background:#2a5298;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1e3c72;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#00000030;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>هودن علي محمود</h1>
+<p>طالبة نظم معلومات إدارية | مهتمة بتطوير الويب والتقنية</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>نبذة عني</h2>
+<p>
+أنا طالبة في تخصص نظم معلومات إدارية وأسعى لتطوير مهاراتي في البرمجة
+وتصميم واجهات المستخدم وبناء مواقع ويب حديثة.
+</p>
+</div>
+
+<div class="card">
+<h2>مهاراتي</h2>
+<ul>
+<li>HTML</li>
+<li>Python</li>
+<li>تصميم واجهات المستخدم</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>موادي المفضلة</h2>
+<ol>
+<li>برمجة الويب</li>
+<li>قواعد البيانات</li>
+<li>أمن المعلومات</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>البرمجة</h2>
+<img class="programming-img"
+src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+</div>
+
+<div class="card">
+<h2>جدولي الدراسي</h2>
+
+<table>
+<tr>
+<th>المادة</th>
+<th>اليوم</th>
+</tr>
+
+<tr>
+<td>HTML</td>
+<td>الأحد</td>
+</tr>
+
+<tr>
+<td>قواعد البيانات</td>
+<td>الثلاثاء</td>
+</tr>
+
+</table>
+</div>
+
+<div class="card">
+<h2>تواصل معي</h2>
+
+<form>
+<input type="text" placeholder="الاسم">
+<input type="email" placeholder="البريد الإلكتروني">
+<button>إرسال</button>
+</form>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
